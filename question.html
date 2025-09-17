@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sathiyapriya Portfolio</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="left">
+      <a href="#">SATHIYAPRIYA G</a>
+    </div>
+
+    <div class="right">
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <!-- Hamburger -->
+    <div class="menu-icon" id="menu-icon">
+      <div></div>
+      <div></div>
+      <div></div>
+    </div>
+  </nav>
+
+  <!-- Sidebar for mobile -->
+  <div class="sidebar" id="sidebar">
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section class="hero-section">
+    <div class="text">
+      <h2>Hi, I'm Sathiyapriya 👋</h2>
+      <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem ipsam assumenda est perspiciatis labore quasi, iure dignissimos.</p>
+    </div>
+
+    <div class="headshot">
+      <img src="sathiya2.jpg" alt="profile picture">
+    </div>
+  </section>
+  <br></br>
+  <br></br>
+  <br></br>
+  <br></br>
+  <br></br>
+
+  <!-- SKILLS SECTION -->
+  <section id="skills" class="skills-section">
+    <h2>Skills</h2>
+    <div class="cells">
+      <div class="cell"><img src="html logo.png" alt="html logo"><span>HTML</span></div>
+      <div class="cell"><img src="css logo.jpg" alt="css logo"><span>CSS</span></div>
+      <div class="cell"><img src="javascript logo.png" alt="js logo"><span>JavaScript</span></div>
+      <div class="cell"><img src="node ja logo.png" alt="node logo"><span>Node.js</span></div>
+      <div class="cell"><img src="react js logo.png" alt="react logo"><span>React.js</span></div>
+    </div>
+  </section>
+  <br></br>
+  <br></br>
+  <br></br>
+  <br></br>
+  <br></br>
+  
+
+  <!-- PROJECT SECTION -->
+  <section id="projects" class="project-section">
+    <h2>My Completed Projects</h2>
+    <div class="container">
+      <div class="box">
+        <h3>Weather Forecasting App</h3>
+        <p>Web application that provides real-time weather updates.</p>
+        <a href="https://github.com/SATHIYAPRIYA-27/Weather_App">Github Link</a>
+      </div>
+      <div class="box">
+        <h3>Object Detection</h3>
+        <p>Deep learning project to identify objects in images and videos.</p>
+        <a href="https://github.com/SATHIYAPRIYA-27/yolo_task1">Github Link</a>
+      </div>
+      <div class="box">
+        <h3>Customer Segmentation</h3>
+        <p>Machine learning model to categorize customers based on behavior.</p>
+        <a href="https://github.com/SATHIYAPRIYA-27/Customer_Segmentation">Github Link</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <h2>Contact Me</h2>
+    <p>Leave me a message below:</p>
+    <div class="form-container">
+      <form>
+        <label for="fname">First Name</label>
+        <input type="text" id="fname" placeholder="Your name..">
+
+        <label for="lname">Last Name</label>
+        <input type="text" id="lname" placeholder="Your last name..">
+
+        <label for="country">Country</label>
+        <select id="country">
+          <option value="india">India</option>
+          <option value="usa">USA</option>
+          <option value="canada">Canada</option>
+        </select>
+
+        <label for="subject">Subject</label>
+        <textarea id="subject" placeholder="Write something.." style="height:150px"></textarea>
+
+        <input type="submit" value="Submit">
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 Sathiyapriya Ganapthy | All Rights Reserved</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
